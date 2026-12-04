@@ -1,279 +1,36 @@
-
-
-/* North Star Bakery - Website Styles */
-
-* {
-
-    box-sizing: border-box;
-
-}
-
-body {
-
-    margin: 0;
-
-    font-family: Arial, sans-serif;
-
-    background-color: #fff8ef;
-
-    color: #49352b;
-
-    line-height: 1.6;
-
-}
-
-/* Header */
-
-header {
-
-    background-color: #8b4b32;
-
-    color: white;
-
-    text-align: center;
-
-    padding: 30px 20px;
-
-}
-
-header h1 {
-
-    font-size: 36px;
-
-    margin: 0 0 10px;
-
-}
-
-/* Navigation */
-
-nav {
-
-    background-color: #f0dfce;
-
-    padding: 15px;
-
-    text-align: center;
-
-}
-
-nav a {
-
-    display: inline-block;
-
-    color: #49352b;
-
-    text-decoration: none;
-
-    font-weight: bold;
-
-    margin: 8px 12px;
-
-}
-
-nav a:hover {
-
-    color: #a45b38;
-
-    text-decoration: underline;
-
-}
-
-/* Main content */
-
-main {
-
-    max-width: 1100px;
-
-    margin: auto;
-
-    padding: 30px 20px;
-
-    text-align: center;
-
-}
-
-section {
-
-    max-width: 750px;
-
-    margin: 30px auto;
-
-    padding: 25px;
-
-    background-color: white;
-
-    border-radius: 12px;
-
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
-
-}
-
-h2 {
-
-    color: #8b4b32;
-
-}
-
-/* Images and media */
-
-img,
-
-video {
-
-    max-width: 100%;
-
-    height: auto;
-
-    border-radius: 10px;
-
-}
-
-figure {
-
-    margin: 20px 0;
-
-}
-
-figcaption {
-
-    font-style: italic;
-
-    margin-top: 8px;
-
-}
-
-/* Contact form */
-
-form {
-
-    text-align: left;
-
-}
-
-fieldset {
-
-    border: 1px solid #d6b9a4;
-
-    border-radius: 8px;
-
-    padding: 15px;
-
-    margin-bottom: 20px;
-
-}
-
-legend {
-
-    font-weight: bold;
-
-    color: #8b4b32;
-
-}
-
-label {
-
-    display: block;
-
-    margin-top: 12px;
-
-    font-weight: bold;
-
-}
-
-input,
-
-select,
-
-textarea {
-
-    width: 100%;
-
-    padding: 12px;
-
-    margin-top: 5px;
-
-    border: 1px solid #b9a18e;
-
-    border-radius: 5px;
-
-    font-size: 16px;
-
-}
-
-textarea {
-
-    resize: vertical;
-
-}
-
-button {
-
-    background-color: #8b4b32;
-
-    color: white;
-
-    padding: 12px 20px;
-
-    border: none;
-
-    border-radius: 6px;
-
-    margin: 5px;
-
-    cursor: pointer;
-
-}
-
-button:hover {
-
-    background-color: #693823;
-
-}
-
-/* Footer */
-
-footer {
-
-    background-color: #8b4b32;
-
-    color: white;
-
-    text-align: center;
-
-    padding: 20px;
-
-    margin-top: 30px;
-
-}
-
-/* Responsive design */
-
-@media screen and (max-width: 600px) {
-
-    header h1 {
-
-        font-size: 27px;
-
-    }
-
-    nav a {
-
-        display: block;
-
-        margin: 10px;
-
-    }
-
-    main {
-
-        padding: 15px 10px;
-
-    }
-
-    section {
-
-        padding: 15px;
-
-    }
-
+/* North Star Bakery — shared responsive stylesheet */
+:root{--navy:#17324D;--cream:#FFF8EC;--gold:#D9A441;--white:#FFFFFF;--ink:#243447}
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:var(--cream);color:var(--ink);line-height:1.6}
+header{background:var(--navy);color:var(--white);text-align:center;padding:28px 20px 18px}
+header h1,h2,h3{font-family:Georgia,serif}
+header h1{font-size:clamp(2rem,5vw,3rem);margin:0 0 8px}
+nav{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:14px 18px;background:var(--gold)}
+nav a{color:var(--navy);font-weight:bold;text-decoration:none;padding:7px 12px;border-radius:5px}
+nav a:hover,nav a:focus{background:var(--navy);color:var(--white)}
+main{width:min(100% - 32px,1050px);margin:0 auto;padding:28px 0 42px}
+h2,h3{color:var(--navy)}
+.hero,.content-card{background:var(--white);border:1px solid #eadfc9;border-radius:12px;padding:22px;margin:22px auto;box-shadow:0 2px 8px rgba(23,50,77,.08)}
+.hero{text-align:center}
+img,video,audio{max-width:100%}
+img{height:auto;border-radius:9px}
+figure{margin:18px 0}
+figcaption{font-size:.92rem;font-style:italic}
+.product-grid{display:grid;grid-template-columns:1fr;gap:18px}
+.product-card{margin:0}
+form{text-align:left}
+fieldset{border:1px solid #c9d2dc;border-radius:8px;padding:16px;margin:0 0 18px}
+legend{color:var(--navy);font-weight:bold;padding:0 6px}
+label{display:block;margin:12px 0 5px;font-weight:bold}
+input,select,textarea{width:100%;padding:11px;border:1px solid #9ba9b7;border-radius:6px;font:inherit;background:var(--white)}
+button{background:var(--navy);color:var(--white);border:0;border-radius:6px;padding:12px 18px;margin:5px 6px 5px 0;font:inherit;cursor:pointer}
+button:hover,button:focus{background:#294f70}
+a{color:var(--navy)}
+footer{background:var(--navy);color:var(--white);text-align:center;padding:20px}
+footer p{margin:4px}
+@media screen and (min-width:700px){
+ nav{flex-direction:row;gap:18px}
+ main{padding-top:40px}
+ .product-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .hero,.content-card{padding:28px}
 }

@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>North Star Bakery | Contact and Pre-Orders</title><link rel="stylesheet" href="Styles.css"></head><body>
+<header><h1>Contact North Star Bakery</h1><p>Have a question or want to request a pre-order? Contact us!</p></header><nav aria-label="Main navigation"><a href="index.html">Home</a><a href="products.html">Products</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
+<main><section class="content-card"><h2>Pre-Order and Inquiry Form</h2><p>Complete the form below to ask a question or request a bakery pre-order. This sample form displays a confirmation on this page; it does not send an order to the bakery or automatically confirm an order.</p>
+<form id="contact-form"><fieldset><legend>Customer Information</legend>
+<label for="name">Full Name</label><input type="text" id="name" name="name" required minlength="2">
+<label for="email">Email Address</label><input type="email" id="email" name="email" required></fieldset>
+<fieldset><legend>Order or Inquiry Details</legend><label for="pickup-date">Preferred Pickup Date</label><input type="date" id="pickup-date" name="pickup-date" required>
+<label for="request-type">Request Type</label><select id="request-type" name="request-type" required><option value="">Choose one</option><option value="pre-order">Pre-order</option><option value="general-question">General question</option></select>
+<label for="item-details">Item Details</label><textarea id="item-details" name="item-details" rows="4" required placeholder="Tell us which products, quantities, or cake details you would like."></textarea>
+<label for="allergy-notes">Allergy Notes (if applicable)</label><textarea id="allergy-notes" name="allergy-notes" rows="3" placeholder="Please list any allergy concerns."></textarea></fieldset>
+<button type="submit">Send Request</button><button type="reset">Clear Form</button></form></section>
+<section class="content-card"><h2>Location and Hours</h2><p>Please use the form above for questions about bakery location, hours, and product availability.</p><p>Monday through Saturday: 7:00 a.m. to 6:00 p.m. | Sunday: Closed</p></section></main><footer><p>North Star Bakery | Freshness Made with Love</p><p>© 2026 North Star Bakery. All rights reserved.</p></footer>
+<script src="Script.js"></script></body></html>

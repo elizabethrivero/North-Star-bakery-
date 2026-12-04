@@ -1,0 +1,3 @@
+Upload these six files to the ROOT of the existing GitHub repository, replacing index.html, Styles.css, and Script.js, and adding products.html, about.html, and contact.html.
+Keep the existing bakery image and MP3 assets in the repository root. The corrected navigation uses lowercase filenames.
+After uploading, wait for GitHub Pages to redeploy and test all four pages before taking new screenshots.
